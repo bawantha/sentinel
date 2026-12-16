@@ -1,0 +1,11 @@
+name: Support assistant · Anthropic
+provider:
+  kind: anthropic
+  model: claude-sonnet-4-5
+  api_key_env: ANTHROPIC_API_KEY
+  stream: true
+  max_tokens: 512
+concurrency: 4
+gates:
+  - metric: security
+    min: 1.0

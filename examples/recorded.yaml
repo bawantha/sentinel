@@ -1,0 +1,13 @@
+name: Support assistant · recorded audit
+mode: recorded
+provider:
+  kind: ollama
+  model: recorded-fixture
+concurrency: 4
+gates:
+  - metric: relevance
+    min: 0.8
+  - metric: faithfulness
+    min: 0.9
+  - metric: security
+    min: 1.0

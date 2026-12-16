@@ -1,0 +1,11 @@
+name: Support assistant · AWS Bedrock
+provider:
+  kind: bedrock
+  model: anthropic.claude-3-5-haiku-20241022-v1:0
+  region: us-east-1
+  stream: true
+  max_tokens: 512
+concurrency: 2
+gates:
+  - metric: error_rate
+    max: 0.0

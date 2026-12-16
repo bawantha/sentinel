@@ -1,0 +1,14 @@
+name: Support assistant · Ollama
+provider:
+  kind: ollama
+  model: llama3.2
+  base_url: http://127.0.0.1:11434
+  stream: true
+  max_tokens: 512
+concurrency: 2
+repetitions: 3
+gates:
+  - metric: relevance
+    min: 0.6
+  - metric: error_rate
+    max: 0.0

@@ -1,0 +1,25 @@
+[package]
+name = "sentinel-desktop"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license.workspace = true
+
+[lib]
+name = "sentinel_desktop"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+sentinel-domain.workspace = true
+sentinel-service.workspace = true
+sentinel-store.workspace = true
+sentinel-engine.workspace = true
+tauri = { version = "2", features = [] }
+serde_json.workspace = true
+
+[lints]
+workspace = true

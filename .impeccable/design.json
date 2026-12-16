@@ -1,0 +1,654 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T06:32:51.272704+00:00",
+  "title": "Design System: Sentinel",
+  "extensions": {
+    "colorMeta": {
+      "light-accent": {
+        "role": "primary",
+        "displayName": "Light Operational Teal",
+        "tonalRamp": [
+          "oklch(15% 0.0363 176.05)",
+          "oklch(26% 0.0630 176.05)",
+          "oklch(38% 0.0921 176.05)",
+          "oklch(50% 0.0969 176.05)",
+          "oklch(62% 0.0969 176.05)",
+          "oklch(74% 0.0969 176.05)",
+          "oklch(86% 0.0543 176.05)",
+          "oklch(95% 0.0194 176.05)"
+        ]
+      },
+      "light-accent-strong": {
+        "role": "primary",
+        "displayName": "Light Emphasized Teal",
+        "tonalRamp": [
+          "oklch(15% 0.0322 174.99)",
+          "oklch(26% 0.0558 174.99)",
+          "oklch(38% 0.0816 174.99)",
+          "oklch(50% 0.0859 174.99)",
+          "oklch(62% 0.0859 174.99)",
+          "oklch(74% 0.0859 174.99)",
+          "oklch(86% 0.0481 174.99)",
+          "oklch(95% 0.0172 174.99)"
+        ]
+      },
+      "light-accent-soft": {
+        "role": "primary",
+        "displayName": "Light Quiet Teal",
+        "tonalRamp": [
+          "oklch(15% 0.0070 171.51)",
+          "oklch(26% 0.0121 171.51)",
+          "oklch(38% 0.0177 171.51)",
+          "oklch(50% 0.0186 171.51)",
+          "oklch(62% 0.0186 171.51)",
+          "oklch(74% 0.0186 171.51)",
+          "oklch(86% 0.0104 171.51)",
+          "oklch(95% 0.0037 171.51)"
+        ]
+      },
+      "light-good": {
+        "role": "secondary",
+        "displayName": "Light Pass Green",
+        "tonalRamp": [
+          "oklch(15% 0.0394 163.76)",
+          "oklch(26% 0.0683 163.76)",
+          "oklch(38% 0.0999 163.76)",
+          "oklch(50% 0.1051 163.76)",
+          "oklch(62% 0.1051 163.76)",
+          "oklch(74% 0.1051 163.76)",
+          "oklch(86% 0.0589 163.76)",
+          "oklch(95% 0.0210 163.76)"
+        ]
+      },
+      "light-bad": {
+        "role": "secondary",
+        "displayName": "Light Finding Red",
+        "tonalRamp": [
+          "oklch(15% 0.0596 24.47)",
+          "oklch(26% 0.1033 24.47)",
+          "oklch(38% 0.1510 24.47)",
+          "oklch(50% 0.1589 24.47)",
+          "oklch(62% 0.1589 24.47)",
+          "oklch(74% 0.1589 24.47)",
+          "oklch(86% 0.0890 24.47)",
+          "oklch(95% 0.0318 24.47)"
+        ]
+      },
+      "light-bad-soft": {
+        "role": "secondary",
+        "displayName": "Light Finding Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0063 31.08)",
+          "oklch(26% 0.0109 31.08)",
+          "oklch(38% 0.0159 31.08)",
+          "oklch(50% 0.0168 31.08)",
+          "oklch(62% 0.0168 31.08)",
+          "oklch(74% 0.0168 31.08)",
+          "oklch(86% 0.0094 31.08)",
+          "oklch(95% 0.0034 31.08)"
+        ]
+      },
+      "light-amber": {
+        "role": "secondary",
+        "displayName": "Light Caution Amber",
+        "tonalRamp": [
+          "oklch(15% 0.0448 67.99)",
+          "oklch(26% 0.0777 67.99)",
+          "oklch(38% 0.1135 67.99)",
+          "oklch(50% 0.1195 67.99)",
+          "oklch(62% 0.1195 67.99)",
+          "oklch(74% 0.1195 67.99)",
+          "oklch(86% 0.0669 67.99)",
+          "oklch(95% 0.0239 67.99)"
+        ]
+      },
+      "light-bg": {
+        "role": "neutral",
+        "displayName": "Light Workspace Ground",
+        "tonalRamp": [
+          "oklch(15% 0.0008 197.12)",
+          "oklch(26% 0.0014 197.12)",
+          "oklch(38% 0.0020 197.12)",
+          "oklch(50% 0.0021 197.12)",
+          "oklch(62% 0.0021 197.12)",
+          "oklch(74% 0.0021 197.12)",
+          "oklch(86% 0.0012 197.12)",
+          "oklch(95% 0.0004 197.12)"
+        ]
+      },
+      "light-surface": {
+        "role": "neutral",
+        "displayName": "Light Panel Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.00)",
+          "oklch(26% 0.0000 0.00)",
+          "oklch(38% 0.0000 0.00)",
+          "oklch(50% 0.0000 0.00)",
+          "oklch(62% 0.0000 0.00)",
+          "oklch(74% 0.0000 0.00)",
+          "oklch(86% 0.0000 0.00)",
+          "oklch(95% 0.0000 0.00)"
+        ]
+      },
+      "light-rail": {
+        "role": "neutral",
+        "displayName": "Light Rail Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0017 179.73)",
+          "oklch(26% 0.0029 179.73)",
+          "oklch(38% 0.0042 179.73)",
+          "oklch(50% 0.0044 179.73)",
+          "oklch(62% 0.0044 179.73)",
+          "oklch(74% 0.0044 179.73)",
+          "oklch(86% 0.0025 179.73)",
+          "oklch(95% 0.0009 179.73)"
+        ]
+      },
+      "light-surface-hover": {
+        "role": "neutral",
+        "displayName": "Light Hover Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0013 174.48)",
+          "oklch(26% 0.0022 174.48)",
+          "oklch(38% 0.0033 174.48)",
+          "oklch(50% 0.0034 174.48)",
+          "oklch(62% 0.0034 174.48)",
+          "oklch(74% 0.0034 174.48)",
+          "oklch(86% 0.0019 174.48)",
+          "oklch(95% 0.0007 174.48)"
+        ]
+      },
+      "light-ink": {
+        "role": "neutral",
+        "displayName": "Light Primary Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0105 195.62)",
+          "oklch(26% 0.0182 195.62)",
+          "oklch(38% 0.0266 195.62)",
+          "oklch(50% 0.0280 195.62)",
+          "oklch(62% 0.0280 195.62)",
+          "oklch(74% 0.0280 195.62)",
+          "oklch(86% 0.0157 195.62)",
+          "oklch(95% 0.0056 195.62)"
+        ]
+      },
+      "light-muted": {
+        "role": "neutral",
+        "displayName": "Light Supporting Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0093 200.01)",
+          "oklch(26% 0.0162 200.01)",
+          "oklch(38% 0.0236 200.01)",
+          "oklch(50% 0.0248 200.01)",
+          "oklch(62% 0.0248 200.01)",
+          "oklch(74% 0.0248 200.01)",
+          "oklch(86% 0.0139 200.01)",
+          "oklch(95% 0.0050 200.01)"
+        ]
+      },
+      "light-subtle": {
+        "role": "neutral",
+        "displayName": "Light Placeholder Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0097 199.84)",
+          "oklch(26% 0.0168 199.84)",
+          "oklch(38% 0.0246 199.84)",
+          "oklch(50% 0.0258 199.84)",
+          "oklch(62% 0.0258 199.84)",
+          "oklch(74% 0.0258 199.84)",
+          "oklch(86% 0.0145 199.84)",
+          "oklch(95% 0.0052 199.84)"
+        ]
+      },
+      "light-line": {
+        "role": "neutral",
+        "displayName": "Light Boundary",
+        "tonalRamp": [
+          "oklch(15% 0.0034 179.59)",
+          "oklch(26% 0.0058 179.59)",
+          "oklch(38% 0.0085 179.59)",
+          "oklch(50% 0.0090 179.59)",
+          "oklch(62% 0.0090 179.59)",
+          "oklch(74% 0.0090 179.59)",
+          "oklch(86% 0.0050 179.59)",
+          "oklch(95% 0.0018 179.59)"
+        ]
+      },
+      "light-input": {
+        "role": "neutral",
+        "displayName": "Light Field Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.00)",
+          "oklch(26% 0.0000 0.00)",
+          "oklch(38% 0.0000 0.00)",
+          "oklch(50% 0.0000 0.00)",
+          "oklch(62% 0.0000 0.00)",
+          "oklch(74% 0.0000 0.00)",
+          "oklch(86% 0.0000 0.00)",
+          "oklch(95% 0.0000 0.00)"
+        ]
+      },
+      "dark-accent": {
+        "role": "primary",
+        "displayName": "Dark Operational Teal",
+        "tonalRamp": [
+          "oklch(15% 0.0474 172.24)",
+          "oklch(26% 0.0821 172.24)",
+          "oklch(38% 0.1200 172.24)",
+          "oklch(50% 0.1263 172.24)",
+          "oklch(62% 0.1263 172.24)",
+          "oklch(74% 0.1263 172.24)",
+          "oklch(86% 0.0707 172.24)",
+          "oklch(95% 0.0253 172.24)"
+        ]
+      },
+      "dark-accent-strong": {
+        "role": "primary",
+        "displayName": "Dark Emphasized Teal",
+        "tonalRamp": [
+          "oklch(15% 0.0431 172.77)",
+          "oklch(26% 0.0746 172.77)",
+          "oklch(38% 0.1091 172.77)",
+          "oklch(50% 0.1148 172.77)",
+          "oklch(62% 0.1148 172.77)",
+          "oklch(74% 0.1148 172.77)",
+          "oklch(86% 0.0643 172.77)",
+          "oklch(95% 0.0230 172.77)"
+        ]
+      },
+      "dark-accent-soft": {
+        "role": "primary",
+        "displayName": "Dark Quiet Teal",
+        "tonalRamp": [
+          "oklch(15% 0.0159 176.02)",
+          "oklch(26% 0.0276 176.02)",
+          "oklch(38% 0.0404 176.02)",
+          "oklch(50% 0.0425 176.02)",
+          "oklch(62% 0.0425 176.02)",
+          "oklch(74% 0.0425 176.02)",
+          "oklch(86% 0.0238 176.02)",
+          "oklch(95% 0.0085 176.02)"
+        ]
+      },
+      "dark-good": {
+        "role": "secondary",
+        "displayName": "Dark Pass Green",
+        "tonalRamp": [
+          "oklch(15% 0.0448 164.04)",
+          "oklch(26% 0.0777 164.04)",
+          "oklch(38% 0.1136 164.04)",
+          "oklch(50% 0.1196 164.04)",
+          "oklch(62% 0.1196 164.04)",
+          "oklch(74% 0.1196 164.04)",
+          "oklch(86% 0.0670 164.04)",
+          "oklch(95% 0.0239 164.04)"
+        ]
+      },
+      "dark-bad": {
+        "role": "secondary",
+        "displayName": "Dark Finding Red",
+        "tonalRamp": [
+          "oklch(15% 0.0461 26.45)",
+          "oklch(26% 0.0800 26.45)",
+          "oklch(38% 0.1169 26.45)",
+          "oklch(50% 0.1230 26.45)",
+          "oklch(62% 0.1230 26.45)",
+          "oklch(74% 0.1230 26.45)",
+          "oklch(86% 0.0689 26.45)",
+          "oklch(95% 0.0246 26.45)"
+        ]
+      },
+      "dark-bad-soft": {
+        "role": "secondary",
+        "displayName": "Dark Finding Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0103 15.20)",
+          "oklch(26% 0.0178 15.20)",
+          "oklch(38% 0.0260 15.20)",
+          "oklch(50% 0.0274 15.20)",
+          "oklch(62% 0.0274 15.20)",
+          "oklch(74% 0.0274 15.20)",
+          "oklch(86% 0.0153 15.20)",
+          "oklch(95% 0.0055 15.20)"
+        ]
+      },
+      "dark-amber": {
+        "role": "secondary",
+        "displayName": "Dark Caution Amber",
+        "tonalRamp": [
+          "oklch(15% 0.0399 78.24)",
+          "oklch(26% 0.0692 78.24)",
+          "oklch(38% 0.1011 78.24)",
+          "oklch(50% 0.1065 78.24)",
+          "oklch(62% 0.1065 78.24)",
+          "oklch(74% 0.1065 78.24)",
+          "oklch(86% 0.0596 78.24)",
+          "oklch(95% 0.0213 78.24)"
+        ]
+      },
+      "dark-bg": {
+        "role": "neutral",
+        "displayName": "Dark Workspace Ground",
+        "tonalRamp": [
+          "oklch(15% 0.0042 217.07)",
+          "oklch(26% 0.0073 217.07)",
+          "oklch(38% 0.0107 217.07)",
+          "oklch(50% 0.0113 217.07)",
+          "oklch(62% 0.0113 217.07)",
+          "oklch(74% 0.0113 217.07)",
+          "oklch(86% 0.0063 217.07)",
+          "oklch(95% 0.0023 217.07)"
+        ]
+      },
+      "dark-surface": {
+        "role": "neutral",
+        "displayName": "Dark Panel Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0058 218.16)",
+          "oklch(26% 0.0100 218.16)",
+          "oklch(38% 0.0146 218.16)",
+          "oklch(50% 0.0154 218.16)",
+          "oklch(62% 0.0154 218.16)",
+          "oklch(74% 0.0154 218.16)",
+          "oklch(86% 0.0086 218.16)",
+          "oklch(95% 0.0031 218.16)"
+        ]
+      },
+      "dark-rail": {
+        "role": "neutral",
+        "displayName": "Dark Rail Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0061 210.02)",
+          "oklch(26% 0.0105 210.02)",
+          "oklch(38% 0.0154 210.02)",
+          "oklch(50% 0.0162 210.02)",
+          "oklch(62% 0.0162 210.02)",
+          "oklch(74% 0.0162 210.02)",
+          "oklch(86% 0.0091 210.02)",
+          "oklch(95% 0.0032 210.02)"
+        ]
+      },
+      "dark-surface-hover": {
+        "role": "neutral",
+        "displayName": "Dark Hover Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0070 213.50)",
+          "oklch(26% 0.0121 213.50)",
+          "oklch(38% 0.0177 213.50)",
+          "oklch(50% 0.0186 213.50)",
+          "oklch(62% 0.0186 213.50)",
+          "oklch(74% 0.0186 213.50)",
+          "oklch(86% 0.0104 213.50)",
+          "oklch(95% 0.0037 213.50)"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Dark Primary Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0043 176.30)",
+          "oklch(26% 0.0074 176.30)",
+          "oklch(38% 0.0108 176.30)",
+          "oklch(50% 0.0114 176.30)",
+          "oklch(62% 0.0114 176.30)",
+          "oklch(74% 0.0114 176.30)",
+          "oklch(86% 0.0064 176.30)",
+          "oklch(95% 0.0023 176.30)"
+        ]
+      },
+      "dark-muted": {
+        "role": "neutral",
+        "displayName": "Dark Supporting Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0079 200.56)",
+          "oklch(26% 0.0138 200.56)",
+          "oklch(38% 0.0201 200.56)",
+          "oklch(50% 0.0212 200.56)",
+          "oklch(62% 0.0212 200.56)",
+          "oklch(74% 0.0212 200.56)",
+          "oklch(86% 0.0118 200.56)",
+          "oklch(95% 0.0042 200.56)"
+        ]
+      },
+      "dark-subtle": {
+        "role": "neutral",
+        "displayName": "Dark Placeholder Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0085 203.97)",
+          "oklch(26% 0.0148 203.97)",
+          "oklch(38% 0.0216 203.97)",
+          "oklch(50% 0.0228 203.97)",
+          "oklch(62% 0.0228 203.97)",
+          "oklch(74% 0.0228 203.97)",
+          "oklch(86% 0.0128 203.97)",
+          "oklch(95% 0.0046 203.97)"
+        ]
+      },
+      "dark-line": {
+        "role": "neutral",
+        "displayName": "Dark Boundary",
+        "tonalRamp": [
+          "oklch(15% 0.0076 211.23)",
+          "oklch(26% 0.0132 211.23)",
+          "oklch(38% 0.0194 211.23)",
+          "oklch(50% 0.0204 211.23)",
+          "oklch(62% 0.0204 211.23)",
+          "oklch(74% 0.0204 211.23)",
+          "oklch(86% 0.0114 211.23)",
+          "oklch(95% 0.0041 211.23)"
+        ]
+      },
+      "dark-input": {
+        "role": "neutral",
+        "displayName": "Dark Field Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0063 216.49)",
+          "oklch(26% 0.0109 216.49)",
+          "oklch(38% 0.0159 216.49)",
+          "oklch(50% 0.0167 216.49)",
+          "oklch(62% 0.0167 216.49)",
+          "oklch(74% 0.0167 216.49)",
+          "oklch(86% 0.0094 216.49)",
+          "oklch(95% 0.0033 216.49)"
+        ]
+      },
+      "dark-primary-ink": {
+        "role": "neutral",
+        "displayName": "Dark Action Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0108 172.41)",
+          "oklch(26% 0.0187 172.41)",
+          "oklch(38% 0.0273 172.41)",
+          "oklch(50% 0.0287 172.41)",
+          "oklch(62% 0.0287 172.41)",
+          "oklch(74% 0.0287 172.41)",
+          "oklch(86% 0.0161 172.41)",
+          "oklch(95% 0.0057 172.41)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Page headline",
+        "purpose": "Page headings, reduced at the stacking breakpoint."
+      },
+      "title": {
+        "displayName": "Panel title",
+        "purpose": "Compact panel hierarchy, reduced at the stacking breakpoint."
+      },
+      "body": {
+        "displayName": "Supporting body",
+        "purpose": "Recurring descriptions and notes; not a root font-size override."
+      },
+      "label": {
+        "displayName": "Form label",
+        "purpose": "Persistent labels and inherited native setup controls."
+      },
+      "control": {
+        "displayName": "Button label",
+        "purpose": "Bounded primary and secondary actions."
+      },
+      "navigation": {
+        "displayName": "Rail destination",
+        "purpose": "Primary workspace destinations."
+      },
+      "numeric": {
+        "displayName": "Performance figure",
+        "purpose": "Tabular measured values; smaller numeric cells retain local sizing."
+      },
+      "code": {
+        "displayName": "Code and identifiers",
+        "purpose": "System monospace for code, configurations and evidence identifiers."
+      }
+    },
+    "shadows": [
+      {
+        "name": "open-narrow-rail",
+        "value": "16px 0 40px rgba(0, 0, 0, 0.2)",
+        "purpose": "Applied only to the open rail at widths up to 760px. Declared --shadow properties are unused."
+      }
+    ],
+    "motion": [
+      {
+        "name": "loader-rotation",
+        "value": "spin 1s linear infinite",
+        "purpose": "Loading and running indicators; reduced-motion preference disables animation."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide-min",
+        "value": "1550px"
+      },
+      {
+        "name": "compact-rail-max",
+        "value": "1200px"
+      },
+      {
+        "name": "stack-max",
+        "value": "980px"
+      },
+      {
+        "name": "toggle-rail-max",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary-light",
+      "description": "Primary evaluation and import actions. Tokens inherit the app theme; the snippet maps the source theme-specific text colors through color-scheme.",
+      "html": "<button class=\"ds-primary\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"M12 5v14\"></path></svg>New evaluation</button>",
+      "css": ".ds-primary{font-family:\"Inter Variable\", Inter, sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line,#dfe7e5);border-radius:6px;font-size:11px;font-weight:550;padding:10px 14px;line-height:1.2;min-height:36px;white-space:nowrap;cursor:pointer;background:var(--accent,#087d69);border-color:var(--accent,#087d69);color:#fff;color:light-dark(#fff,#10241e);}.ds-primary:hover{background:var(--accent-strong,#006654);}.ds-primary:focus-visible{outline:2px solid var(--accent,#087d69);outline-offset:4px;}.ds-primary:disabled{cursor:not-allowed;opacity:.5;}"
+    },
+    {
+      "name": "Secondary button",
+      "kind": "button",
+      "refersTo": "button-secondary-light",
+      "description": "Bounded secondary actions such as importing a dataset or exporting a report.",
+      "html": "<button class=\"ds-secondary\">Export report</button>",
+      "css": ".ds-secondary{font-family:\"Inter Variable\", Inter, sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line,#dfe7e5);border-radius:6px;font-size:11px;font-weight:550;padding:10px 14px;line-height:1.2;min-height:36px;white-space:nowrap;cursor:pointer;background:var(--surface,#fff);color:var(--ink,#152b2b);}.ds-secondary:hover{background:var(--surface-hover,#f5f8f7);}.ds-secondary:focus-visible{outline:2px solid var(--accent,#087d69);outline-offset:4px;}.ds-secondary:disabled{cursor:not-allowed;opacity:.5;}"
+    },
+    {
+      "name": "Text action",
+      "kind": "button",
+      "description": "Compact contextual actions in panel footers and setup pages.",
+      "html": "<button class=\"ds-text\">Inspect results <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"></path></svg></button>",
+      "css": ".ds-text{font-family:\"Inter Variable\", Inter, sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:6px;color:var(--accent,#087d69);font-size:10px;font-weight:550;padding:4px 0;line-height:1.5;border:0;background:none;cursor:pointer;}.ds-text:hover{text-decoration:underline;text-underline-offset:4px;}.ds-text:focus-visible{outline:2px solid var(--accent,#087d69);outline-offset:4px;}.ds-text:disabled{cursor:not-allowed;opacity:.5;}"
+    },
+    {
+      "name": "Icon control",
+      "kind": "button",
+      "description": "Named compact controls, including opening a report and toggling navigation.",
+      "html": "<button class=\"ds-icon\" aria-label=\"Open report\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"></path></svg></button>",
+      "css": ".ds-icon{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:5px;color:var(--muted,#5e7374);flex-shrink:0;border:0;background:none;cursor:pointer;}.ds-icon:hover{background:var(--surface-hover,#f5f8f7);color:var(--ink,#152b2b);}.ds-icon:focus-visible{outline:2px solid var(--accent,#087d69);outline-offset:4px;}.ds-icon:disabled{cursor:not-allowed;opacity:.5;}"
+    },
+    {
+      "name": "Labeled field",
+      "kind": "input",
+      "refersTo": "input-light",
+      "description": "Native setup fields with a persistent label and shared keyboard focus.",
+      "html": "<label class=\"ds-label\">Run name<input class=\"ds-input\" placeholder=\"Evaluation name\" /></label>",
+      "css": ".ds-label{font-family:\"Inter Variable\", Inter, sans-serif;display:flex;flex-direction:column;gap:9px;font-size:11px;font-weight:500;color:var(--ink,#152b2b);}.ds-input{font:inherit;color:var(--ink,#152b2b);background:var(--input,#fff);border:1px solid var(--line,#dfe7e5);border-radius:6px;padding:10px 12px;min-width:0;caret-color:var(--accent,#087d69);}.ds-input::placeholder{color:var(--subtle,#617778);opacity:1;}.ds-input:focus-visible{outline:2px solid var(--accent,#087d69);outline-offset:4px;}"
+    },
+    {
+      "name": "Search field",
+      "kind": "input",
+      "description": "Focus belongs to the compact search wrapper, including its icon.",
+      "html": "<label class=\"ds-search\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><path d=\"m21 21-4.3-4.3\"></path></svg><input aria-label=\"Search runs\" placeholder=\"Search runs…\" /></label>",
+      "css": ".ds-search{font-family:\"Inter Variable\", Inter, sans-serif;display:flex;gap:8px;align-items:center;padding:7px 9px;border:1px solid var(--line,#dfe7e5);border-radius:5px;max-width:210px;color:var(--muted,#5e7374);background:var(--input,#fff);}.ds-search input{font:inherit;font-size:10px;color:var(--ink,#152b2b);background:var(--input,#fff);border:0;outline:none;padding:0;width:100%;min-width:0;border-radius:0;caret-color:var(--accent,#087d69);}.ds-search input::placeholder{color:var(--subtle,#617778);opacity:1;}.ds-search:focus-within{outline:2px solid var(--accent,#087d69);outline-offset:2px;}.ds-search input:focus-visible{outline:0;}"
+    },
+    {
+      "name": "Workspace navigation",
+      "kind": "nav",
+      "refersTo": "navigation-selected-light",
+      "description": "Selected route uses quiet teal, teal text and an accessible current-page state.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Preview navigation\"><button class=\"ds-nav-item\" aria-current=\"page\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2\"></path><path d=\"M6.453 15h11.094\"></path><path d=\"M8.5 2h7\"></path></svg>Evaluations</button><button class=\"ds-nav-item\">Datasets</button></nav>",
+      "css": ".ds-nav{display:grid;gap:5px;}.ds-nav-item{font-family:\"Inter Variable\", Inter, sans-serif;display:flex;align-items:center;gap:12px;border:0;border-radius:6px;font-size:12px;font-weight:500;text-align:left;padding:12px 13px;color:var(--muted,#5e7374);width:100%;line-height:1.2;background:none;cursor:pointer;}.ds-nav-item:hover{background:var(--surface-hover,#f5f8f7);color:var(--ink,#152b2b);}.ds-nav-item[aria-current=\"page\"]{background:var(--accent-soft,#e4f4ee);color:var(--accent,#087d69);}.ds-nav-item:focus-visible{outline:2px solid var(--accent,#087d69);outline-offset:4px;}"
+    },
+    {
+      "name": "Metadata and status labels",
+      "kind": "chip",
+      "description": "Read-only source states and input-mode metadata; preview labels are not evaluation results.",
+      "html": "<div class=\"ds-chip-row\"><span class=\"ds-tag\">Recorded outputs</span><span class=\"ds-status ds-passed\"><span></span>Passed</span><span class=\"ds-status ds-failed\"><span></span>Failed</span><span class=\"ds-status\"><span></span>Cancelled</span></div>",
+      "css": ".ds-chip-row{font-family:\"Inter Variable\", Inter, sans-serif;display:flex;flex-wrap:wrap;align-items:center;gap:8px;}.ds-tag{display:inline-flex;align-items:center;white-space:nowrap;border:1px solid var(--line,#dfe7e5);border-radius:4px;padding:4px 6px;font-size:9px;color:var(--muted,#5e7374);font-weight:450;line-height:1.2;}.ds-status{display:inline-flex;align-items:center;gap:6px;font-size:9px;padding:5px 7px;border-radius:5px;line-height:1;color:var(--muted,#5e7374);background:var(--surface-hover,#f5f8f7);}.ds-status>span{width:4px;height:4px;border-radius:50%;background:currentColor;}.ds-passed{color:var(--good,#087653);background:var(--accent-soft,#e4f4ee);}.ds-failed{color:var(--bad,#bb403f);background:var(--bad-soft,#fff0ed);}"
+    },
+    {
+      "name": "Evidence panel",
+      "kind": "card",
+      "refersTo": "panel-light",
+      "description": "Flat source-derived panel and title row. The empty wording previews structure without inventing scores.",
+      "html": "<section class=\"ds-panel\"><div class=\"ds-panel-title\"><h2>Quality scores</h2></div><div class=\"ds-panel-body\"><p>No quality scores available.</p></div></section>",
+      "css": ".ds-panel{font-family:\"Inter Variable\", Inter, sans-serif;border:1px solid var(--line,#dfe7e5);border-radius:9px;background:var(--surface,#fff);color:var(--ink,#152b2b);overflow:hidden;}.ds-panel-title{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 22px 17px;min-height:58px;}.ds-panel-title h2{margin:0;font-size:14px;letter-spacing:-.015em;font-weight:600;}.ds-panel-body{padding:22px;}.ds-panel-body p{margin:0;color:var(--muted,#5e7374);font-size:12px;line-height:1.6;}"
+    },
+    {
+      "name": "Expandable case evidence",
+      "kind": "custom",
+      "description": "Native details preserve complete evidence. This is a structural preview with explicitly labeled placeholder content.",
+      "html": "<details class=\"ds-case\"><summary><strong>Preview case</strong><span>Evidence layout</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"></path></svg></summary><div class=\"ds-evidence\"><dl><dt>Input</dt><dd>Placeholder input for this component preview.</dd><dt>Observed response</dt><dd class=\"ds-observed\">No response</dd></dl></div></details>",
+      "css": ".ds-case{font-family:\"Inter Variable\", Inter, sans-serif;border-top:1px solid var(--line,#dfe7e5);color:var(--ink,#152b2b);background:var(--surface,#fff);}.ds-case summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;padding:18px 22px;font-size:10px;}.ds-case summary::-webkit-details-marker{display:none;}.ds-case summary>strong{font-weight:550;min-width:125px;}.ds-case summary>span{flex:1;color:var(--muted,#5e7374);}.ds-case summary>svg{color:var(--muted,#5e7374);flex-shrink:0;}.ds-case[open] summary>svg{transform:rotate(90deg);}.ds-evidence{padding:8px 22px 25px 51px;}.ds-evidence dl{display:grid;grid-template-columns:135px minmax(0,1fr);font-size:11px;gap:16px;line-height:1.65;margin:0 0 18px;}.ds-evidence dt{color:var(--muted,#5e7374);}.ds-evidence dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;}.ds-observed{background:var(--bg,#f5f7f7);border-radius:5px;padding:10px 12px;}.ds-case summary:focus-visible{outline:2px solid var(--accent,#087d69);outline-offset:4px;}@media(max-width:760px){.ds-case summary{gap:9px;padding-inline:16px;}.ds-case summary>strong{min-width:0;}.ds-evidence{padding-left:22px;}.ds-evidence dl{grid-template-columns:1fr;gap:8px;}.ds-evidence dd{margin-bottom:10px;}.ds-evidence dt{font-size:10px;}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Sentinel engineering workspace",
+    "overview": "The user-approved world is a compact engineering workspace: neutral surfaces,\nteal accents, precise labels and an emphasis on evidence. Density supports scanning\nrun results and finding failed criteria. Inter supplies one consistent interface\nvoice; monospace is reserved for code and identifiers.\n\nLight and dark themes share the same structure, dimensions and state vocabulary.\nFlat panels, thin boundaries and restrained changes of surface tone establish the\nhierarchy. Charts express available measurements; recorded examples and heuristic\nscores stay explicitly identified.\n\n**Verification scope:** This specification was extracted from\n`apps/desktop/src/styles.css`, `App.tsx` and the React components in\n`apps/desktop/src/components/` after the source fixes. The finish reviewer scored\nall eight listed source fixes resolved, but its disposition remains **recapture**.\nThe CUA browser host was unavailable and there are no valid screenshots for this\npass. Rendered appearance, font loading, contrast in context, responsive overflow,\nfocus visibility and expanded evidence layouts remain visually unverified.",
+    "keyCharacteristics": [
+      "Compact typography and aligned numeric values.",
+      "Neutral light and dark surfaces with teal actions and selection.",
+      "Text labels and evidence alongside state colors.",
+      "Flat panels and native controls with visible keyboard focus."
+    ],
+    "rules": [
+      {
+        "name": "The State Evidence Rule",
+        "body": "Pair semantic color with a label, value or accessible\nstate description; color alone must not carry the result.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Interface Voice Rule",
+        "body": "Keep interface text in self-hosted Inter and\nreserve monospace for code and identifiers.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Workspace Rule",
+        "body": "Use boundaries and surface tone for ordinary panels;\nreserve the implemented cast shadow for the open narrow-screen rail.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** preserve the compact neutral workspace, teal accent and both themes.",
+      "**Do** keep interface typography self-hosted and numeric values aligned.",
+      "**Do** pair state color with visible or accessible text and retain full evidence.",
+      "**Do** preserve keyboard focus, native controls and reduced-motion behavior.",
+      "**Do** identify recorded examples and heuristic scores where they are shown."
+    ],
+    "donts": [
+      "**Don't** add decorative charts or fabricate histories and performance values.",
+      "**Don't** apply the unused shadow properties to ordinary panels without a design decision.",
+      "**Don't** replace evidence with color-only status or hide complete content behind truncation.",
+      "**Don't** treat this source documentation or resolved source fixes as rendered visual approval."
+    ]
+  }
+}

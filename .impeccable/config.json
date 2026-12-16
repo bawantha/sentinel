@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-14T06:35:16.666Z",
+        "reason": "Agent: Inter was intentionally selected for legibility and consistent numerals in Sentinel's compact evaluation tables and controls; the approved direction prioritizes an engineering workspace and scanability."
+      }
+    ]
+  }
+}

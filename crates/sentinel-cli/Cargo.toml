@@ -1,0 +1,30 @@
+[package]
+name = "sentinel-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license.workspace = true
+description = "Local-first AI evaluation, benchmarking and security testing"
+
+[[bin]]
+name = "sentinel"
+path = "src/main.rs"
+
+[dependencies]
+sentinel-domain.workspace = true
+sentinel-store.workspace = true
+sentinel-service.workspace = true
+sentinel-engine.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+serde_json.workspace = true
+clap = { version = "4", features = ["derive"] }
+anyhow.workspace = true
+axum.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true
