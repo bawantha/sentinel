@@ -36,7 +36,7 @@ jobs:
           test "$status" -eq 1
           target/release/sentinel validate --config examples/ollama.yaml --dataset examples/datasets/support.json
           target/release/sentinel list
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: recorded-evaluation-evidence
           path: reports/example.json
@@ -59,7 +59,7 @@ jobs:
       - run: cargo build -p sentinel-cli
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: browser-test-evidence
@@ -92,7 +92,7 @@ jobs:
       - run: cargo clippy -p sentinel-desktop --all-targets -- -D warnings
       - run: cargo test -p sentinel-desktop
       - run: npm run desktop -- build --no-bundle
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: sentinel-desktop-${{ matrix.os }}
           path: |
