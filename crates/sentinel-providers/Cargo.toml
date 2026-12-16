@@ -15,7 +15,7 @@ futures-util.workspace = true
 chrono.workspace = true
 sha2.workspace = true
 hex.workspace = true
-hmac = "0.12"
+hmac = "0.13"
 crc32fast = "1"
 tokio.workspace = true
 
